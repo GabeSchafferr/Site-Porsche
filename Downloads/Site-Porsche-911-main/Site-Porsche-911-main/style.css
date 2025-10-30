@@ -1,0 +1,461 @@
+@import url("https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Exo 2", sans-serif;
+  font-style: italic;
+  outline: none;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  text-transform: capitalize;
+}
+
+.header {
+  background-color: #eeeff2;
+  color: rgb(0, 0, 0);
+}
+
+.header h1 {
+  text-align: center;
+  padding: 1rem;
+  letter-spacing: 15px;
+  font-size: 2.5rem;
+}
+
+.icons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.icons {
+  cursor: pointer;
+}
+
+.icons:hover img {
+  width: 32px;
+  height: 32px;
+}
+
+.header section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  margin-left: 6rem;
+  margin-right: 6rem;
+  height: auto;
+}
+
+.home-container {
+  background: url("./assets/home-img.jpg");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  margin: 0;
+}
+
+body {
+  background-color: #eeeff2;
+}
+
+.content {
+  max-width: 40rem;
+  margin-left: 4rem;
+}
+
+.content h3{
+  font-size: 2.5rem;
+  color: rgb(187, 187, 187);
+  padding-top: 16rem;
+}
+
+.content p {
+  font-size: 1.2rem;
+  color: white;
+  line-height: 1.8;
+  margin: 1rem 0;
+}
+
+.btn {
+  background: transparent;
+  color: white;
+  border: 1.5px solid white;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  /* deixe 0px se quiser bem quadrado */
+  backdrop-filter: blur(2px);
+  /* leve efeito de vidro, opcional */
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  border-color: #f0f0f0;
+}
+
+.modelo {
+  text-align: center;
+  font-size: 1.5rem;
+  color: rgb(0, 0, 0);
+  padding-top: 3rem;
+}
+
+.modelo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 2rem;
+  /* fundo escuro elegante */
+  flex-wrap: wrap;
+  /* responsivo: empilha em telas menores */
+}
+
+.modelo-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+  width: 100%;
+  margin: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  max-width: 800px;
+}
+
+.modelo-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.6s ease;
+  display: block;
+  object-position: center;
+}
+
+.modelo-box .text-1 {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: rgb(255, 255, 255);
+  letter-spacing: 1px;
+}
+
+
+.modelo-box p {
+  color: black;
+  font-size: 1.2rem;
+  margin: 2rem 1rem;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  display: flex;
+  top: 0;
+  left: 0;
+  width: 800px;
+  height: 200px;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.modelo-box:hover .overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.overlay .text-1 {
+  font-size: 2.8rem;
+  letter-spacing: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: black;
+}
+
+.porsche-search {
+  display: flex;
+  align-items: center;
+  /* alinha verticalmente */
+  justify-content: space-between;
+  /* espaço entre os itens */
+  max-width: 1500px;
+  margin: 10px auto;
+  gap: 130px;
+  margin-top: 16rem;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 2rem;
+  margin-top: 3rem;
+}
+
+.image-content img {
+  max-width: 1000px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0px 8px rgba(0, 0, 0, 0.3);
+}
+
+.text h3 {
+  color: black;
+  font-size: 3.5rem;
+}
+
+.text p {
+  margin-top: 2.5rem;
+  margin-bottom: 3rem;
+  font-size: 1.2rem;
+  line-height: 2;
+  color: rgb(73, 73, 73);
+}
+
+.btn-2 {
+  background: rgba(0, 0, 0, 0.753);
+  color: white;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.btn-2:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: translateY(-2px);
+}
+
+.search-box {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  width: 200px;
+}
+
+.model {
+  max-width: 1300px;
+  margin: 8rem auto;
+  padding: 40px 20px;
+}
+
+.model h3 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  width: 380px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  object-fit: contain;
+  height: 200px;
+  display: block;
+  margin: 30px 0 20px;
+}
+
+.card h3 {
+  font-size: 1.7rem;
+  margin: 10px 0;
+}
+
+.card span {
+  font-size: 1.2rem;
+  color: #000000;
+}
+
+.card p {
+  margin: 6px 0;
+  line-height: 1.4;
+  color: #5c5c5c;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.botoes button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.inserir {
+  background-color: #000;
+  color: #fff;
+}
+
+.comprar {
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+}
+
+.model-2 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.model-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.porsche-destaque {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: auto;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.text-2 {
+  position: absolute;
+  text-align: center;
+  align-items: center;
+  margin-left: 15rem;
+  font-size: 3rem;
+  z-index: 1;
+  color: rgb(255, 255, 255);
+}
+
+.porsche-image {
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;  
+  display: flex;
+}
+
+.porsche-destaque img{
+  filter: brightness(0.8);
+  z-index: 0;
+  height: auto;
+  display: block;
+}
+
+
+.text-2 h2 {
+  font-size: 5.5rem;
+  margin: 2rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.text-2 p {
+  font-size: 1.7rem;
+  margin: 3rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  color: rgb(240, 240, 240);
+}
+
+.footer {
+  background: #000000;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+  color: #fff;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  position: obsolute;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+footer {
+  display: flex;
+  padding: 2rem 2rem;
+}
+
+.footer p {
+  padding: 1rem;
+  font-size: 1rem;
+  color: #fff ;
+}
+
+.text-3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 2rem;
+  gap: 4rem;
+}
+
+.footer h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-line {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 20px 0;
+  width: 100%;
+}
+
