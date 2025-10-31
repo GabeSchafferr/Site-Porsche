@@ -6,19 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Porsche</title>
     <link rel="stylesheet" href="style.css">
+    
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
 </head>
 
 <body>
     <header class="header">
         <section>
 
-            <div class="icons">
+            <div class="icons" data-aos="fade-up" data-aos-delay="100">
                 <img width="27" height="27" src="https://img.icons8.com/ios/50/1A1A1A/menu--v7.png" alt="search" />
                 <div class="menuIcon">menu</div>
             </div>
-            <h1> Porsche </h1>
 
-            <div class="icons">
+            <div class="firstTitle" data-aos="fade-up" data-aos-delay="200">
+            <h1> Porsche </h1>
+            </div>
+            <div class="icons" data-aos="fade-up" data-aos-delay="200">
                 <img width="27" height="27" src="https://img.icons8.com/ios/50/1A1A1A/user--v1.png" alt="search" />
             </div>
 
@@ -27,7 +32,7 @@
 
     <div class="home-container">
         <section id="home">
-            <div class="content">
+            <div class="content" data-aos="fade-up" data-aos-delay="100">
                 <h3>Conheça a Porsche 911 GT3 2025</h3>
                 <p>Descubra a emoção da condução com a nova Porsche 911 GT3 2025. Com um motor de alta performance,
                     design aerodinâmico e tecnologia de ponta, este carro esportivo redefine o que significa velocidade
@@ -40,7 +45,7 @@
     <section class="modelo" id="modelo">
         <h2 class="title">Sua viagem com a Porsche começa agora.</h2>
         <div class="modelo-container">
-            <div class="modelo-box">
+            <div class="modelo-box" data-aos="fade-up" data-aos-delay="100">
                 <img src="assets/container-1.jpg" alt="porsche911">
                 <div class="overlay">
                     <div class="text-1">Velocidade</div>
@@ -50,7 +55,7 @@
                     motor turbo de alta potência, oferece uma experiência de condução emocionante e ágil.</p>
             </div>
 
-            <div class="modelo-box">
+            <div class="modelo-box" data-aos="fade-up" data-aos-delay="200">
                 <img src="assets/container-2.jpg" alt="porsche911">
                 <div class="overlay">
                     <div class="text-1">Esportivo</div>
@@ -63,7 +68,7 @@
 
             </div>
 
-            <div class="modelo-box">
+            <div class="modelo-box" data-aos="fade-up" data-aos-delay="300">
                 <img src="assets/container-3.jpg" alt="porsche911">
                 <div class="overlay">
                     <div class="text-1">Conforto</div>
@@ -73,7 +78,7 @@
                     pilotagem eletrizante, ideal para quem busca emoção nas pistas e nas ruas.</p>
             </div>
 
-            <div class="modelo-box">
+            <div class="modelo-box" data-aos="fade-up" data-aos-delay="400">
                 <img src="assets/container-4.jpg" alt="porsche911">
                 <div class="overlay">
                     <div class="text-1">Segurança</div>
@@ -109,7 +114,7 @@
     <section class="model">
         <h3 class="title">Modelos Porsche</h3>
         <div class="cards-container">
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
                 <img src="assets/model-1.png" alt="Porsche model 1">
                 <h3> 911 Carreta T </h3>
                 <p><span>4,5 s</span><br>Aceleração 0-100 km/h</p>
@@ -121,7 +126,7 @@
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
                 <img src="assets/model-2.png" alt="Porsche model 2">
                 <h3> 718 Cayman Style Edition </h3>
                 <p><span>4,9 s</span><br>Aceleração 0-100 km/h</p>
@@ -133,7 +138,7 @@
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="300">
                 <img src="assets/model-3.png" alt="Porsche model 2">
                 <h3> 911 Carrera GTS </h3>
                 <p><span>3,0 s</span><br>Aceleração 0-100 km/h</p>
@@ -145,7 +150,7 @@
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="400">
                 <img src="assets/model-4.png" alt="Porsche model 2">
                 <h3> 911 Carrera </h3>
                 <p><span>4,1 s</span><br>Aceleração 0-100 km/h</p>
@@ -157,7 +162,7 @@
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="500">
                 <img src="assets/model-5.png" alt="Porsche model 2">
                 <h3> 718 Cayman GTS 4.0 </h3>
                 <p><span>4,0 s</span><br>Aceleração 0-100 km/h</p>
@@ -169,7 +174,7 @@
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" data-aos="fade-up" data-aos-delay="600">
                 <img src="assets/model-6.png" alt="Porsche model 2">
                 <h3> 718 Cayman </h3>
                 <p><span>4,9 s</span><br>Aceleração 0-100 km/h</p>
@@ -230,7 +235,11 @@
                 <p>Entre em contato conosco através das redes sociais.</p>
 
                 <div class="social-icons">
-
+                    <nav>
+                      <a href="#" aria-label="Instagram"><img width="50" height="50" src="https://img.icons8.com/ios/50/EBEBEB/instagram-new--v1.png" alt="instagram-new--v1"/></a>
+                      <a href="#" aria-label="Facebook"><img width="50" height="50" src="https://img.icons8.com/ios/50/EBEBEB/facebook-new.png" alt="facebook-new"/></a>
+                    <a href="#" aria-label="Linkedin"><img width="50" height="50" src="https://img.icons8.com/ios/50/EBEBEB/linkedin.png" alt="linkedin"/></a>
+                    </nav>
                 </div>
             </div>
 
@@ -241,15 +250,23 @@
                 <p>Sustentabilidade</p>
             </div>
 
+      
             <hr class="footer-line">
 
             <div class="text-4">
                 <p>© 2025 Porsche Brasil Importadora de Veículos Ltda.</p>
             </div>
+
+            <div class="porscheTitle">
+                <h5>Porsche</h5>    
+            </div>
         </div>
     </div>
     </div>
     </footer>
+    <!-- AOS Animation Library -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
 </body>
 <script src="script.js"></script>
 
