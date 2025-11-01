@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Porsche</title>
     <link rel="stylesheet" href="style.css">
-    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
 </head>
@@ -16,8 +16,39 @@
         <section>
 
             <div class="icons" data-aos="fade-up" data-aos-delay="100">
-                <img width="27" height="27" src="https://img.icons8.com/ios/50/1A1A1A/menu--v7.png" alt="search" />
-                <div class="menuIcon">menu</div>
+                
+                <button class="menuIcon">
+                    <i class="fa-solid fa-bars"></i>
+                    menu
+                </button>
+            </div>
+
+            <nav class="menu-lateral">
+                <button class="back-menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <ul>
+                    <li>
+                        <a href="#" data-aos="fade-right" data-aos-delay="100" >Modelos      </a>
+                    </li>
+
+                    <li>
+                         <a href="#" data-aos="fade-right" data-aos-delay="200" >Serviços      </a>
+                    </li>
+
+                    <li>
+                         <a href="#" data-aos="fade-right" data-aos-delay="300" >Experiência     </a>
+                    </li>
+
+                    <li>
+                         <a href="#" data-aos="fade-right" data-aos-delay="400" >Porsche Center     </a>
+                    </li> 
+                </ul>
+            </nav>
+
+            <div class="background">
+
             </div>
 
             <div class="firstTitle" data-aos="fade-up" data-aos-delay="200">
@@ -30,6 +61,7 @@
         </section>
     </header>
 
+    <main class="conteudo">
     <div class="home-container">
         <section id="home">
             <div class="content" data-aos="fade-up" data-aos-delay="100">
@@ -41,6 +73,7 @@
             </div>
         </section>
     </div>
+</main>
 
     <section class="modelo" id="modelo">
         <h2 class="title">Sua viagem com a Porsche começa agora.</h2>
@@ -264,9 +297,8 @@
     </div>
     </div>
     </footer>
-    <!-- AOS Animation Library -->
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 </body>
 <script src="script.js"></script>
 
