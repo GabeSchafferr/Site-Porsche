@@ -1,4 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+
 
 @font-face {
   font-family: "Porsche911";
@@ -43,7 +46,7 @@
   background-color: #7574747a;
   transition: color 0.8s, transform 0.2s;
   border-radius: 3px;
-  padding: 0.2rem;
+  transform: scale(1.05);
 }
 
 .icons {
@@ -57,8 +60,7 @@
 }
 
 .icons:hover img {
-  width: 32px;
-  height: 32px;
+  transform: scale(1.15);
 }
 
 .header section {
@@ -70,6 +72,10 @@
   margin-left: 6rem;
   margin-right: 6rem;
   height: auto;
+}
+
+header h1 {
+  transition: none;
 }
 
 .home-container {
@@ -172,9 +178,10 @@ body {
 }
 
 .content h3 {
-  font-size: 2.5rem;
-  color: rgb(187, 187, 187);
+  font-size: 3rem;
+  color: rgb(255, 255, 255);
   padding-top: 16rem;
+  font-family: "Roboto Condensed", "Inter Tight", sans-serif;
 }
 
 .content p {
@@ -215,7 +222,6 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1rem;
   padding: 2rem 2rem;
   flex-wrap: wrap;
 }
@@ -238,7 +244,7 @@ body {
 
 .modelo-box img {
   width: 100%;
-  height: 200px;
+  height: 250px;
   object-fit: cover;
   border-radius: 8px;
   transition: transform 0.6s ease;
@@ -255,21 +261,24 @@ body {
 
 .modelo-box p {
   color: black;
-  font-size: 1.2rem;
-  margin: 2rem 1rem;
+  font-size: 1.4rem;
+  font-weight: 300;
   min-height: 100px;
   display: flex;
   align-items: center;
   justify-content: center;
+  font-family: "Roboto Condensed", "Inter Tight", sans-serif;
+  letter-spacing: 0.3px;
 }
 
 .overlay {
   position: absolute;
   display: flex;
   top: 0;
-  left: 0;
+  left: 0; /* Efeito ao passar mouse em cima das imagens carro modelo-box */
   width: 800px;
-  height: 200px;
+  border-radius: 10px;
+  height: 250px;
   background: rgba(0, 0, 0, 0.5);
   justify-content: center;
   align-items: center;
@@ -307,10 +316,13 @@ p {
   margin-top: 8rem;
 }
 
-.title {
+.modelo h2 {
   text-align: center;
   margin-bottom: 2rem;
   margin-top: 3rem;
+  font-family: "Roboto Condensed", "Inter Tight", sans-serif;
+  font-size: 4.5rem;
+  font-weight: 100;
 }
 
 .image-content img {
@@ -371,10 +383,24 @@ p {
   padding: 40px 20px;
 }
 
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.model .title {
+  font-family: "Roboto Condensed", "Inter Tight", sans-serif;
+  font-size: 4rem;
+  font-weight: 100;
+}
+
 .model h3 {
   font-size: 2.5rem;
   margin-bottom: 30px;
   font-weight: 700;
+  align-items: center;
+  justify-content: center;
 }
 
 .cards-container {
@@ -610,3 +636,5 @@ p {
   letter-spacing: 15px;
   text-align: center;
 }
+
+
