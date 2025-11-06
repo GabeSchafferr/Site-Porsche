@@ -1,8 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
 
-
-
 @font-face {
   font-family: "Porsche911";
   src: url("fonts/911porscha/911porschav3.ttf") format("truetype");
@@ -22,9 +20,13 @@
   text-transform: capitalize;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .header {
-  background-color: #eeeff2;
-  color: rgb(0, 0, 0);
+  background-color: transparent;
+  color: rgb(218, 218, 218);
 }
 
 .header h1 {
@@ -33,6 +35,7 @@
   padding: 1rem;
   letter-spacing: 15px;
   font-size: 2.5rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 .menuIcon {
@@ -40,27 +43,51 @@
   font-size: 1rem;
   font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background-color: transparent;
+  color: #ffffff;
+  z-index: 1;
 }
 
 .menuIcon:hover {
-  background-color: #7574747a;
   transition: color 0.8s, transform 0.2s;
   border-radius: 3px;
-  transform: scale(1.05);
+  transform: scale(1.02);
+  background: #7a7a7aa8;
 }
 
 .icons {
   display: flex;
-  gap: 1rem;
+  gap: 1.2rem;
   align-items: center;
 }
 
 .icons {
   cursor: pointer;
+  color: #dfdfdf;
+  background-color: transparent;
+  z-index: 1;
 }
 
-.icons:hover img {
-  transform: scale(1.15);
+.icons i {
+  font-size: 1.2rem;
+}
+
+.icons:hover i {
+  transform: scale(1.1);
+  background-color: #7a7a7ac9;
+  border-radius: 80%;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px; /* controla o tamanho da sombra */
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent);
+  pointer-events: none; /* não interfere no clique */
+  z-index: 0;
 }
 
 .header section {
@@ -76,19 +103,21 @@
 
 header h1 {
   transition: none;
+  position: relative;
+  z-index: 1;
 }
 
-.home-container {
+.background-Img {
   background: url("./assets/home-img.jpg");
-
   height: 100vh;
   background-position: center;
   background-size: cover;
   margin: 0;
+  transition: background-image 1s ease;
 }
 
 body {
-  background-color: #eeeff2;
+  background-color: #d8d9db;
 }
 
 .back-menu {
@@ -96,7 +125,7 @@ body {
   margin-left: 0.8rem;
   align-items: center;
   background: transparent;
-  color: white;
+  color: rgb(0, 0, 0);
 
   padding: 0.4rem 1.1rem;
   display: flex;
@@ -104,7 +133,8 @@ body {
 }
 
 .back-menu:hover {
-  background-color: #333;
+  background-color: #3333336b;
+  border-radius: 1rem;
 }
 
 .menu-lateral {
@@ -113,10 +143,10 @@ body {
   top: 0;
   width: 300px;
   height: 100%;
-  background-color: #0a0a0a;
+  background-color: #ffffff;
   z-index: 99;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-  border-right: 1px solid #eeeff294;
+  border-right: 1px solid #000000e7;
 }
 
 .menu-lateral.active {
@@ -135,7 +165,7 @@ body {
 
 .menu-lateral ul li a {
   text-decoration: none;
-  color: #eeeff2;
+  color: #000000;
   font-size: 1.4rem;
   display: flex;
   align-items: center;
@@ -143,8 +173,7 @@ body {
 }
 
 .menu-lateral ul li:hover {
-  background-color: #333;
-  border-bottom: 1px solid #eeeff29c;
+  background-color: #33333369;
 }
 
 .menuIcon.active {
@@ -172,23 +201,34 @@ body {
   visibility: visible;
 }
 
+main {
+  display: flex;
+}
+
 .content {
   max-width: 40rem;
-  margin-left: 4rem;
+  margin-left: 5rem;
 }
 
 .content h3 {
-  font-size: 3rem;
+  font-size: 4.5rem;
   color: rgb(255, 255, 255);
   padding-top: 16rem;
   font-family: "Roboto Condensed", "Inter Tight", sans-serif;
+  font-weight: 300;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
 }
 
 .content p {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   color: white;
   line-height: 1.8;
-  margin: 1rem 0;
+  margin: 2rem 0;
+  font-family: "Roboto Condensed", "Inter Tight", sans-serif;
+}
+
+.content a {
+  margin-bottom: 3rem;
 }
 
 .btn {
@@ -413,16 +453,16 @@ p {
 .card {
   background: #ffffff;
   border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
   width: 380px;
   padding: 20px;
   text-align: left;
-  transition: transform 0.2s ease;
 }
 
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 }
 
 .card img {
@@ -497,6 +537,8 @@ p {
   overflow: hidden;
   margin-bottom: 0;
   padding-bottom: 0;
+  height: 100vh;
+  width: 100%;
 }
 
 .text-2 {
@@ -509,12 +551,14 @@ p {
   color: rgb(255, 255, 255);
 }
 
-.porsche-image {
+.porsche-image img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  display: flex;
   justify-content: center;
   align-items: center;
-  display: flex;
+  object-fit: cover;
+  position: relative;
 }
 
 .porsche-destaque img {
@@ -637,4 +681,21 @@ p {
   text-align: center;
 }
 
+.social-icons img:hover {
+  transform: scale(1.1);
+}
 
+.menu-lateral.active {
+  animation: slideIn 0.4s ease forwards;
+}
+
+@keyframes slideIn {
+  from {
+    left: -300px;
+    opacity: 0;
+  }
+  to {
+    left: 0;
+    opacity: 1;
+  }
+}

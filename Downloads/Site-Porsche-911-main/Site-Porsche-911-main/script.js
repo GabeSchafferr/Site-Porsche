@@ -29,3 +29,26 @@ backMenu.addEventListener("click", () => {
   background.classList.remove("active");
   conteudo.classList.remove("active");
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.getElementById("background-Img");
+
+  const imagens = [
+    "./assets/home-img.jpg",
+    "./assets/home-img-2.jpg",
+    "./assets/home-img-3.jpg" /* função trocar imagens header */,
+  ];
+
+  let indice = 0;
+
+  function trocarImagem() {
+    indice = (indice + 1) % imagens.length;
+    header.style.backgroundImage = `url(${imagens[indice]})`;
+  }
+
+  // define a primeira imagem
+  header.style.backgroundImage = `url(${imagens[0]})`;
+
+  // troca a cada 5 segundos
+  setInterval(trocarImagem, 5000);
+});
